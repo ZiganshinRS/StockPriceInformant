@@ -1,0 +1,4 @@
+WATCHLIST_FILE = "watchlist.json"
+UPDATE_INTERVAL_MIN = 1
+THRESHOLD = 0.05  # 5%
+SOUND_FILE = "alert.mp3"

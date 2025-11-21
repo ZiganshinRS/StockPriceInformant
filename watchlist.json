@@ -1,0 +1,86 @@
+{
+  "YDEX": {
+    "target": 5203.8,
+    "purchase": 4336.5
+  },
+  "OZON": {
+    "target": 5687.4,
+    "purchase": 4739.5
+  },
+  "ROSN": {
+    "target": 693.78,
+    "purchase": 578.15
+  },
+  "LKOH": {
+    "target": 8554.0,
+    "purchase": 7128.25
+  },
+  "X5": {
+    "target": 4273.8,
+    "purchase": 3561.5
+  },
+  "SMLT": {
+    "target": 1621.8,
+    "purchase": 1351.5
+  },
+  "PIKK": {
+    "target": 871.1,
+    "purchase": 725.9
+  },
+  "PLZL": {
+    "target": 2767.2,
+    "purchase": 2306.0
+  },
+  "GMKN": {
+    "target": 153.95,
+    "purchase": 128.29
+  },
+  "T": {
+    "target": 4136.4,
+    "purchase": 3447.0
+  },
+  "SBERP": {
+    "target": 379.68,
+    "purchase": 316.4
+  },
+  "BSPB": {
+    "target": 439.74,
+    "purchase": 366.45
+  },
+  "NVTK": {
+    "target": 1848.7,
+    "purchase": 1540.6
+  },
+  "SVCB": {
+    "target": 24.29,
+    "purchase": 20.24
+  },
+  "SFIN": {
+    "target": 1715.0,
+    "purchase": 1429.2
+  },
+  "SBER": {
+    "target": 367.3,
+    "purchase": 306.08
+  },
+  "IRAO": {
+    "target": 5.1,
+    "purchase": 4.25
+  },
+  "POSI": {
+    "target": 3750.0,
+    "purchase": 3125.0
+  },
+  "PHOR": {
+    "target": 9024.0,
+    "purchase": 7520.0
+  },
+  "MSNG": {
+    "target": 3.861,
+    "purchase": 3.2175
+  },
+  "HYDR": {
+    "target": 1.08,
+    "purchase": 0.9
+  }
+}
